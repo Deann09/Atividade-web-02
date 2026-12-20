@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#28594e"/><stop offset="1" stop-color="#101b1a"/></linearGradient><linearGradient id="skin" x2="0" y2="1"><stop stop-color="#f0c5a8"/><stop offset="1" stop-color="#bd8068"/></linearGradient></defs>
+<rect width="400" height="400" fill="url(#bg)"/><circle cx="200" cy="156" r="116" fill="#ffffff" opacity=".06"/>
+<path d="M67 400c9-91 58-135 133-135s124 44 133 135" fill="#303b3c"/>
+<path d="M122 150c-7-68 22-112 80-112 67 0 91 46 78 119l-16 75H139z" fill="#3d302a"/>
+<ellipse cx="202" cy="169" rx="82" ry="101" fill="url(#skin)"/>
+<path d="M119 143c-5-70 32-113 88-113 54 0 91 40 82 105-24-9-38-30-47-52-29 28-68 42-123 44z" fill="#4a392f"/>
+<path d="M151 168q20-14 39 0M218 168q20-14 39 0" stroke="#392b28" stroke-width="7" fill="none" stroke-linecap="round"/>
+<ellipse cx="171" cy="180" rx="6" ry="8" fill="#252525"/><ellipse cx="238" cy="180" rx="6" ry="8" fill="#252525"/>
+<path d="M194 190l-8 27 18 2M174 237q28 18 55-1" stroke="#81554b" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M151 250q50 38 101 0l21 44H128z" fill="#a97865" opacity=".35"/>
+<path d="M100 400q15-97 99-97t101 97" fill="#66736c"/><path d="M160 310l40 37 40-37" fill="#e1e2d9"/>
+<text x="200" y="378" text-anchor="middle" font-family="Arial" font-size="19" font-weight="bold" fill="#fff" opacity=".85">JESSE</text></svg>

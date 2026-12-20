@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+<defs>
+ <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#f4e6c9"/><stop offset="1" stop-color="#c5a77e"/></linearGradient>
+ <linearGradient id="red" x2="0" y2="1"><stop stop-color="#ff4538"/><stop offset="1" stop-color="#a90013"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="600" height="900" fill="url(#paper)"/>
+<g opacity=".14" stroke="#563c2a" stroke-width="2"><path d="M0 110H600M0 190H600M0 270H600M0 350H600M0 430H600M0 510H600M0 590H600M0 670H600M0 750H600"/></g>
+<circle cx="300" cy="430" r="245" fill="#fff" opacity=".16"/>
+<path d="M0 630L600 520V900H0Z" fill="#57443a"/>
+<path d="M0 710L600 620V900H0Z" fill="#2b2b2a"/>
+<!-- two friends -->
+<g>
+ <path d="M74 900q-5-180 65-235 45-30 95 0 65 55 70 235" fill="#202d39"/>
+ <ellipse cx="206" cy="430" rx="94" ry="123" fill="#dba77e"/>
+ <path d="M111 430q-20-165 91-170 119 0 101 177-32-53-68-96-59 34-124 24z" fill="#3b2920"/>
+ <path d="M143 442q24-14 45 0m42 0q22-14 44 0" stroke="#39261e" stroke-width="9" fill="none"/>
+ <ellipse cx="166" cy="456" rx="8" ry="12" fill="#211b18"/><ellipse cx="252" cy="456" rx="8" ry="12" fill="#211b18"/>
+ <path d="M184 505q28 20 55-2" stroke="#8e4c43" stroke-width="7" fill="none" stroke-linecap="round"/>
+ <path d="M292 900q0-190 65-235 45-30 100 0 66 55 70 235" fill="#273c4a"/>
+ <ellipse cx="401" cy="430" rx="94" ry="123" fill="#e3b58b"/>
+ <path d="M308 424q-2-161 96-164 105 0 91 167-35-53-73-88-51 38-114 32z" fill="#593d2b"/>
+ <path d="M340 442q24-14 45 0m42 0q22-14 44 0" stroke="#39261e" stroke-width="9" fill="none"/>
+ <ellipse cx="364" cy="456" rx="8" ry="12" fill="#211b18"/><ellipse cx="451" cy="456" rx="8" ry="12" fill="#211b18"/>
+ <path d="M380 505q28 20 55-2" stroke="#8e4c43" stroke-width="7" fill="none" stroke-linecap="round"/>
+</g>
+<g transform="rotate(-5 300 205)">
+ <text x="300" y="110" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="bold" letter-spacing="8" fill="#27221e">GREG MOTTOLA FILM</text>
+ <text x="300" y="245" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-size="104" font-weight="900" font-style="italic" letter-spacing="-7" fill="url(#red)" stroke="#171717" stroke-width="12" paint-order="stroke">SUPERBAD</text>
+ <text x="300" y="290" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="bold" letter-spacing="5" fill="#29221d">É HOJE</text>
+</g>
+<rect x="0" y="0" width="600" height="900" fill="none" stroke="#171717" stroke-width="8"/>
+</svg>
